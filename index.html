@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Mnkuu ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background:linear-gradient(135deg,#ffb6c1,#ffc0cb);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+color:#fff;
+}
+
+.page{
+display:none;
+max-width:700px;
+padding:40px;
+}
+
+.page.active{
+display:block;
+}
+
+h1{
+font-size:38px;
+margin-bottom:20px;
+}
+
+p{
+font-size:20px;
+line-height:1.6;
+}
+
+button{
+margin-top:30px;
+padding:18px 35px;
+border:none;
+background:#ff4d88;
+color:white;
+font-size:18px;
+border-radius:50px;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover{
+background:#ff1a66;
+}
+
+.biglove{
+font-size:60px;
+font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+<h1>Dear Mahak 💗</h1>
+
+<p>
+I know that in our relationship I have hurt you many times and made you cry.  
+For that, I am truly sorry from my heart.  
+
+You mean so much to me… more than just a girlfriend, you are like my wife, my partner, my everything.  
+
+There is a small message for you, my sweetheart.  
+Please click the button below.
+</p>
+
+<button onclick="nextPage()">❤️</button>
+</div>
+
+
+<!-- PAGE 2 -->
+<div class="page">
+<p>
+Dear Mnkuu 💗  
+
+You are truly a blessing in my life.  
+I am very grateful to you because even after I hurt you and made you cry, you still tried to understand me.  
+
+You stood with me, supported me and became my strength when I needed it the most.  
+
+Thank you so much for always being there for me, my babu. 🥹💗
+</p>
+
+<button onclick="nextPage()">❤️</button>
+</div>
+
+
+<!-- PAGE 3 -->
+<div class="page">
+<p>
+Mnkuu, you are so cute, sweet and loving. 🩷  
+
+Yesterday we had a fight, but even after that you didn’t leave me.  
+Instead, you tried to solve the misunderstandings between us.  
+
+You apologized, shared your feelings and even tried to make me happy afterwards.  
+
+Thank you so much for all of that. 🥹💗  
+It shows how pure and beautiful your love is, and how much you truly love me.
+</p>
+
+<button onclick="nextPage()">❤️</button>
+</div>
+
+
+<!-- PAGE 4 -->
+<div class="page">
+<p>
+Mnkuu, fights and misunderstandings happen between every couple.  
+
+But the couples who stay together and overcome them are the real ones — just like us. 🥹💗  
+
+I am really grateful that you understand me so much.  
+
+In the future we might fight again, we might have misunderstandings again…  
+but I know we will always stay together and solve everything.  
+
+No matter how long it takes, we will fix it.  
+
+Because I have **infinite trust** in your love towards me. 💗✨
+</p>
+
+<br>
+
+<p><b>And at last, all I want to say is…</b></p>
+
+<button onclick="nextPage()">❤️</button>
+</div>
+
+
+<!-- PAGE 5 -->
+<div class="page">
+<h1 class="biglove">
+I LOVEEEE YOUUUUU<br>
+DEAR MNKUUU 💗😘
+</h1>
+</div>
+
+
+<script>
+let current=0;
+const pages=document.querySelectorAll(".page");
+
+function nextPage(){
+pages[current].classList.remove("active");
+current++;
+pages[current].classList.add("active");
+}
+</script>
+
+</body>
+</html>
